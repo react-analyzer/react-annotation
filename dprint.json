@@ -1,38 +1,9 @@
 {
-  "lineWidth": 160,
-  "typescript": {
-    "indentWidth": 2,
-    "quoteStyle": "preferDouble",
-    "quoteProps": "asNeeded",
-    "arguments.preferSingleLine": false,
-    "parameters.preferSingleLine": true,
-    "importDeclaration.sortNamedImports": "caseSensitive",
-    "exportDeclaration.sortNamedExports": "caseSensitive",
-    "module.sortImportDeclarations": "caseSensitive",
-    "module.sortExportDeclarations": "caseSensitive"
-  },
-  "json": {
-    "indentWidth": 2
-  },
-  "yaml": {
-    "indentWidth": 2
-  },
   "markdown": {},
   "excludes": [
-    "**/.next",
-    "**/*-lock.json",
-    "**/*-lock.yaml",
-    "**/dist",
-    "**/node_modules",
-    "**/test/fixtures"
+    "**/node_modules"
   ],
   "plugins": [
-    "npm:@dprint/typescript@0.96.1",
-    "npm:@dprint/json@0.25.1",
-    "npm:@dprint/markdown@0.25.0",
-    "npm:@dprint/toml@0.8.0",
-    "npm:dprint-plugin-malva@0.16.0",
-    "npm:dprint-plugin-markup@0.27.5",
-    "npm:dprint-plugin-yaml@0.6.0"
+    "npm:@dprint/markdown@0.25.0"
   ]
 }

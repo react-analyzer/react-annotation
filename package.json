@@ -7,8 +7,7 @@
     "react",
     "typescript",
     "jsdoc",
-    "annotation",
-    "tsl"
+    "annotation"
   ],
   "homepage": "https://github.com/react-analyzer/react-annotation",
   "bugs": {
@@ -24,18 +23,11 @@
   "scripts": {
     "format:check": "dprint check",
     "format:write": "dprint fmt",
-    "lint": "pnpm run lint:ts && pnpm run lint:spell",
-    "lint:spell": "cspell lint --relative --no-progress \"**\"",
-    "lint:ts": "tsl"
+    "lint": "cspell lint --relative --no-progress \"**\""
   },
   "devDependencies": {
-    "@tsconfig/node24": "^24.0.5",
-    "@tsconfig/strictest": "^2.0.8",
-    "@types/node": "^26.6.4",
     "cspell": "^10.3.6",
-    "dprint": "^0.61.1",
-    "tsl": "^1.0.30",
-    "typescript": "^6.0.3"
+    "dprint": "^0.61.1"
   },
   "packageManager": "pnpm@12.10.1",
   "engines": {
