@@ -1,6 +1,6 @@
 {
   "extends": [
-    "@local/configs/tsconfig.base.json",
+    "@tsconfig/strictest/tsconfig.json",
     "@tsconfig/node24/tsconfig.json"
   ],
   "compilerOptions": {
@@ -8,31 +8,30 @@
       "DOM"
     ],
     "module": "ESNext",
-    "moduleDetection": "force",
     "moduleResolution": "bundler",
-    "skipLibCheck": true,
-    "strict": true,
-    "erasableSyntaxOnly": true,
-    "strictBindCallApply": true,
-    "strictFunctionTypes": true,
-    "strictNullChecks": true,
-    "strictPropertyInitialization": true,
-    "exactOptionalPropertyTypes": true,
+    "moduleDetection": "force",
     "noEmit": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "resolveJsonModule": true,
+    "erasableSyntaxOnly": true,
     "types": [
+      "tsl/patches",
       "@types/node"
+    ],
+    "plugins": [
+      {
+        "name": "tsl/plugin"
+      }
     ]
   },
   "include": [
     "."
   ],
   "exclude": [
-    "apps",
-    "examples",
     "node_modules",
     "packages/*/dist",
-    "packages/*/src",
-    "packages/*/*/dist",
-    "packages/*/*/src"
+    "packages/*/*/dist"
   ]
 }

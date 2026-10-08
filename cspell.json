@@ -1,0 +1,12 @@
+{
+  "version": "0.2",
+  "ignorePaths": [
+    "pnpm-lock.yaml"
+  ],
+  "words": [
+    "callees",
+    "esbuild",
+    "mult",
+    "Subtyping"
+  ]
+}

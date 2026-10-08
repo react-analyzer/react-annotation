@@ -1,6 +1,23 @@
 packages:
-  - ".pkgs/*"
-  - "apps/*"
   - "packages/*"
-  - "packages/*/*"
-  - "examples/*"
+allowBuilds:
+  dprint: true
+  esbuild: true
+minimumReleaseAgeExclude:
+  - "@dprint/android-arm64@0.61.1"
+  - "@dprint/android-x64@0.61.1"
+  - "@dprint/darwin-arm64@0.61.1"
+  - "@dprint/darwin-x64@0.61.1"
+  - "@dprint/linux-arm64-glibc@0.61.1"
+  - "@dprint/linux-arm64-musl@0.61.1"
+  - "@dprint/linux-loong64-glibc@0.61.1"
+  - "@dprint/linux-loong64-musl@0.61.1"
+  - "@dprint/linux-ppc64-glibc@0.61.1"
+  - "@dprint/linux-ppc64-musl@0.61.1"
+  - "@dprint/linux-riscv64-glibc@0.61.1"
+  - "@dprint/linux-riscv64-musl@0.61.1"
+  - "@dprint/linux-x64-glibc@0.61.1"
+  - "@dprint/linux-x64-musl@0.61.1"
+  - "@dprint/win32-arm64@0.61.1"
+  - "@dprint/win32-x64@0.61.1"
+  - dprint@0.61.1
